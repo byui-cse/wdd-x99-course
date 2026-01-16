@@ -63,9 +63,9 @@ During Phase 1 of the Design Sprint, the team focuses on understanding the probl
 - [ ] **List sprint questions** Get pessimistic. Ask: How could we fail? Turn these into question you could answer this week. List them on the whiteboard.
 - [ ] **Make a map** List customer and key players on the left. Draw the ending, with your completed goal on the right. Make a flowchart between showing how customers interact with your product. Keep is simple: 5-15 steps.
 - [ ] **Ask the Experts** Interview experts on you sprint team and guests from the outside. Ask about vision, customer research, how things work, and previous efforts. Update the long-term goal, questions, and map as you go.
-- [ ] **Explain How Might We notes** Reframe problems as opportunities. Start with HWM (how might we) on the sticky notes. Write one idea per sticky note.
+- [ ] **Explain How Might We notes** Reframe problems as opportunities. Start with HMW (how might we) on the sticky notes. Write one idea per sticky note.
 - [ ] **Organize HMW notes** Stick the HMW notes on the wall. Move like ideas near each other. Label them as they emerge. Don’t perfect it.
-- [ ] **Vote on HWM notes** Use stickers to vote for HMW. Move winners to map.
+- [ ] **Vote on HMW notes** Use stickers to vote for HMW. Move winners to map.
 - [ ] **Pick a target** Circle the most important customer and one target moment on the wall. Product Manager makes the final call.
 
 
