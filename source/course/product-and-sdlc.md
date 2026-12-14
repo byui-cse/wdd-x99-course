@@ -72,7 +72,7 @@ Answer these in your own words. Use examples from your team's product to show ho
 
 4. **Suppose the software passes its tests, but users still cannot accomplish the task the feature was meant to support.** Explain the difference between verification and validation in this situation. Which SDLC work might need to be revisited, and what product development learning could help the team decide what to change?
 
-5. **Your team has hopefully deployed a working version.** What would you need to evaluate or change before supporting many real users reliably? Consider capacity, performance, security, monitoring, backups, and ongoing support. What areas would you focus on to scale your product?
+5. **Your team is working towards a deployed working version.** What would you need to evaluate or change before supporting many real users reliably? Consider capacity, performance, security, monitoring, backups, and ongoing support. What areas would you focus on to scale your product?
 
 ## Takeaway
 
