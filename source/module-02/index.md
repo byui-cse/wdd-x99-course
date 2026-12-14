@@ -106,3 +106,5 @@ The *Software Development Lifecycle (SDLC)* provides a structured approach to bu
 * *Testing:* Test early and often—use both automated tests and real customer feedback
 * *Deployment:* Ship early and frequently to learn from real-world usage
 * *Maintenance:* Refine based on user behavior and emerging insights (start the process over again)
+
+For a closer look at how the product development lifecycle connects to the SDLC, see [Product Development and the SDLC](../course/product-and-sdlc.html).
