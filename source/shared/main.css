@@ -596,3 +596,50 @@ div.phase-table + table tr th {
   border-bottom: 3px solid black;
 }
 
+/* Article tables */
+
+article table {
+  width: 100%;
+  margin: 10px 0 25px;
+  border: 1px solid var(--light-border-color);
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  color: var(--text-color);
+  font: 16px/1.45 "Roboto", sans-serif;
+}
+
+article th,
+article td {
+  padding: 13px 15px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--light-border-color);
+}
+
+article th {
+  background: var(--accent-color);
+  color: var(--white-color);
+  font-weight: bold;
+}
+
+article tbody tr:nth-child(even) {
+  background: #edf4f8;
+}
+
+article tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  article table {
+    font-size: 14px;
+  }
+
+  article th,
+  article td {
+    padding: 10px;
+  }
+}
+

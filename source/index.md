@@ -20,6 +20,7 @@ If you're a student, the content, assignments, and deadlines you'll be responsib
 
 * [Course Syllabus](./course/syllabus.html)
 * [Product Team Expectations](./course/products.html)
+* [Product Development and the SDLC](./course/product-and-sdlc.html)
 
 ## Module Links
 
