@@ -62,17 +62,17 @@ The course gives you experience with parts of this lifecycle, but a prototype, M
 
 ## Check your understanding
 
-Answer these in your own words. Use a specific example from your team's product where possible.
+Answer these in your own words. Use examples from your team's product to show how the ideas apply.
 
-1. **A stakeholder asks for a feature, but the request is vague.** What questions would you ask to clarify the expected behavior, constraints, and quality needs? Write one example of a vague request as a requirement a tester could check.
+1. **Explain the SDLC to someone who has never taken this course.** What are its main activities, what does each contribute to building software, and why might a team revisit activities instead of moving through them only once?
 
-2. **Choose a feature from your project.** What would a developer need to know to implement it? Describe one design decision, one part of the implementation, and one test that would show whether it meets a requirement.
+2. **How is the SDLC different from the product development lifecycle?** Describe the main question each lifecycle helps a team answer, then explain how they work together when a team decides what product problem to solve and builds software to address it.
 
-3. **What is the difference between verification and validation?** Give one example of a test that checks whether software meets a requirement and one way to learn whether it solves the user's problem.
+3. **Choose one part of your product.** Trace it through the SDLC: what need or requirement shaped it, what design decision guided it, how was it implemented, and how could the team verify it works as intended? Where did customer feedback or business priorities influence those choices?
 
-4. **Suppose every test passes, but users still misunderstand a feature.** What does that tell you about the difference between meeting requirements and meeting user needs? Which requirement, design, or validation activity would you revisit?
+4. **Suppose the software passes its tests, but users still cannot accomplish the task the feature was meant to support.** Explain the difference between verification and validation in this situation. Which SDLC work might need to be revisited, and what product development learning could help the team decide what to change?
 
-5. **Your team has a working demo. What additional work would be needed to deploy it for real users and maintain it afterward?** Consider the operating environment, monitoring, support, updates, and fixes.
+5. **Your team has hopefully deployed a working version.** What would you need to evaluate or change before supporting many real users reliably? Consider capacity, performance, security, monitoring, backups, and ongoing support. What areas would you focus on to scale your product?
 
 ## Takeaway
 
